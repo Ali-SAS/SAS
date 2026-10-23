@@ -16,6 +16,7 @@ const AUTOLOAD_PAYLOADS = [
   "kstuff-1.13-fpkg-dr-test5.elf",
   "ShadowMountPlus_1.7beta4.elf",
   "CheatRunner.elf",
+  "web-file-mgr-v1.12.elf",
 ];
 
 const SHELLCODE = {
