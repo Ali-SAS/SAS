@@ -17,6 +17,7 @@ const AUTOLOAD_PAYLOADS = [
   "ShadowMountPlus_1.7beta4.elf",
   "CheatRunner.elf",
   "web-file-mgr-v1.12.elf",
+  "garlic-savemgr.elf",
 ];
 
 const SHELLCODE = {
