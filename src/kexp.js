@@ -15,6 +15,7 @@ const AUTOLOAD_DELAY_MS = 3000;
 const AUTOLOAD_PAYLOADS = [
   "Kstuff-NG-1.04-Beta.elf",
   "VI-Patch-v1.9.4.elf",
+  "web-file-mgr-v1.15.elf",
 ];
 
 const SHELLCODE = {
