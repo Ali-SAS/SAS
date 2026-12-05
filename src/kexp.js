@@ -13,11 +13,8 @@ const AUTOLOAD_DELAY_MS = 3000;
 
 // Payloads loaded automatically, in order, once the kernel exploit is done.
 const AUTOLOAD_PAYLOADS = [
-  "kstuff-1.13-fpkg-dr-test5.elf",
-  "ShadowMountPlus_1.7beta4.elf",
-  "CheatRunner.elf",
-  "web-file-mgr-v1.12.elf",
-  "garlic-savemgr.elf",
+  "Kstuff-NG-1.04-Beta.elf",
+  "VI-Patch-v1.9.4.elf",
 ];
 
 const SHELLCODE = {
